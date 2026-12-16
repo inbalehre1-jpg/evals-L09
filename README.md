@@ -1,6 +1,6 @@
 # מעגל תרגום שמוכיח את עצמו – Evals לסוכני תרגום (שיעור 09, חלק ב׳)
 
-**קוד זיהוי:** `XXXXXXXX` &nbsp;|&nbsp; **תחום הטקסטים:** מסחר מקוון (e-commerce) &nbsp;|&nbsp; **כלים:** Claude Code, uv, Python
+**קוד זיהוי:** `biu-xxxx` &nbsp;|&nbsp; **תחום הטקסטים:** מסחר מקוון (e-commerce) &nbsp;|&nbsp; **כלים:** Claude Code, uv, Python
 
 מעגל תרגום EN → FR → HE → EN עם שלושה תת-סוכנים (haiku), כל אחד בהקשר נקי משלו, ושופט נפרד (sonnet)
 שרואה רק את המקור ואת הסוף. מזריקים רעש מבוקר, מודדים בשלושה שופטים (Levenshtein, cosine, שופט עם מחוון),
